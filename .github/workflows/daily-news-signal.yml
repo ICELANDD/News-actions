@@ -3,7 +3,7 @@ name: Daily Tech & AI News Signal
 on:
   schedule:
     # รันทุกวัน เวลา 07:00 น. (UTC+7 = 00:00 UTC)
-    - cron: '0 0 * * *'
+    - cron: '0 */6 * * *'
   workflow_dispatch: # กดรันเองได้ด้วย
 
 jobs:
